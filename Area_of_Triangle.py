@@ -22,6 +22,7 @@ s = (a + b + c) / 2
 area = math.sqrt(s * (s - a) * (s - b) * (s - c))
 
 # Display the result
+
 print(f"The area of the triangle is: {area}")
 
 
